@@ -1,16 +1,78 @@
-# React + Vite
+# 🌌 Solar System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Solar System is an interactive and responsive web application built with **React**, **Vite**, and **Bootstrap**. The project provides an engaging way to explore the planets of our solar system through a modern user interface, informative content, and smooth navigation.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- ☀️ Interactive Solar System interface
+- 🪐 Information about all major planets
+- 📱 Fully responsive design
+- 🎨 Modern and visually appealing UI
+- ⚡ Smooth navigation and animations
+- 🌍 Planet images and descriptions
+- 💻 Optimized for desktop and mobile devices
 
-## React Compiler
+## 🛠️ Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- Bootstrap 5
+- HTML5
+- CSS3
+- JavaScript (ES6+)
 
-## Expanding the ESLint configuration
+## 📂 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```text
+solar-system/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── images/
+│   ├── App.jsx
+│   ├── App.css
+│   ├── main.jsx
+│   └── index.css
+├── index.html
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/richakumari07/solar-system.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd solar-system
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+## 🎯 Learning Outcomes
+
+- Developed a responsive React application using reusable components.
+- Enhanced frontend development skills with React, Bootstrap, and Vite.
+- Created an engaging and visually appealing user interface.
+- Improved component-based architecture and project organization.
+- Practiced building interactive web applications with clean and maintainable code.
+
+## 👩‍💻 Developed By
+
+**Richa Kumari**
